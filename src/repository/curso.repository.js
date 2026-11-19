@@ -5,7 +5,7 @@ db.run(`
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         nome  TEXT  NOT NULL UNIQUE,
         area TEXT NOT NULL,
-        nivel  TEXT  NOT NULL
+        nivel  TEXT  NOT NULL,
         modalidade  TEXT  NOT NULL
 
     )
