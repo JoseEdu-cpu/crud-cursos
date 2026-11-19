@@ -1,0 +1,20 @@
+{
+  "name": "crud-cursos",
+  "version": "1.0.0",
+  "description": "crud cursos",
+  "homepage": "https://github.com/JoseEdu-cpu/crud-cursos#readme",
+  "bugs": {
+    "url": "https://github.com/JoseEdu-cpu/crud-cursos/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoseEdu-cpu/crud-cursos.git"
+  },
+  "license": "ISC",
+  "author": "Jose Eduardo",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
