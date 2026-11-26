@@ -10,4 +10,6 @@ const db = new sqlite3.Database('database.sqlite',
     }
 );
 
+db.serialize();
+
 export default db;

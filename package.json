@@ -2,6 +2,10 @@
   "name": "crud-cursos",
   "version": "1.0.0",
   "description": "crud cursos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
   "homepage": "https://github.com/JoseEdu-cpu/crud-cursos#readme",
   "bugs": {
     "url": "https://github.com/JoseEdu-cpu/crud-cursos/issues"
@@ -13,8 +17,8 @@
   "license": "ISC",
   "author": "Jose Eduardo",
   "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "dependencies": {
+    "express": "^4.22.3",
+    "sqlite3": "^5.1.6"
   }
 }

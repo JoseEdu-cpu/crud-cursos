@@ -35,6 +35,19 @@ function createCursoRepository(novoCurso) {
     });
 }
 
+function readALLCursosRepository() {
+    return new Promise((resolve, reject) => {
+        db.all(`SELECT * FROM curso`, [], (error, rows) => {
+            if (error) {
+                reject(error);
+            } else {
+                resolve(rows);
+            }
+        });
+    });
+}
+
 export default {
-    createCursoRepository
+    createCursoRepository,
+    readALLCursosRepository
 }
