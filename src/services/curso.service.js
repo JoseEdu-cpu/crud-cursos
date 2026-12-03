@@ -17,7 +17,18 @@ async function readALLCursosService() {
     return cursos;
 }
 
+async function deleteCursoService(id) {
+    const mensagemRetorno = await cursoRepository.deleteCursoRepository(id);
+
+    if (!mensagemRetorno) {
+        throw new Error(`Erro ao excluir curso com id ${id}`);
+    }
+
+    return mensagemRetorno;
+}
+
 export default {
     createCursoService,
-    readALLCursosService
+    readALLCursosService,
+    deleteCursoService
 }

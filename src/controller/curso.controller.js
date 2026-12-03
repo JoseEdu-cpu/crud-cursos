@@ -18,11 +18,24 @@ async function readALLCursosController(request, response) {
 
         response.status(200).send(cursos);
     } catch(error) {
-        response.status(500).send(error.message);
+        response.status(404).send(error.message);
+    }
+}
+
+async function deleteCursoController(request, response) {
+    const { id } = request.params;
+
+    try {
+        const retorno = await cursoService.deleteCursoService(id);
+
+        response.status(200).send(retorno);
+    } catch(error) {
+        response.status(400).send(error.message);
     }
 }
 
 export default {
     createCursoController,
-    readALLCursosController
+    readALLCursosController,
+    deleteCursoController
 }       
