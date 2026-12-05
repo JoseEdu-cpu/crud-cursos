@@ -49,7 +49,7 @@ function readALLCursosRepository() {
 
 function deleteCursoRepository(id) {
     return new Promise((resolve, reject) => {
-        db.run(`DELETE FROM curso WHERE id = ?`, [id], 
+        db.run(`DELETE FROM curso WHERE id_cursos = ?`, [id], 
             function (error) {
              if (error) {
                 reject(error);
@@ -67,7 +67,7 @@ function updateCursoRepository(id, cursoAtualizado) {
         const { nome, area, nivel, modalidade } = cursoAtualizado;
 
         db.run(
-            `UPDATE curso SET nome = ?, area = ?, nivel = ?, modalidade = ? WHERE id = ?`,
+            `UPDATE curso SET nome = ?, area = ?, nivel = ?, modalidade = ? WHERE id_cursos = ?`,
             [nome, area, nivel, modalidade, id],
             (error) => {
                 if (error) {
